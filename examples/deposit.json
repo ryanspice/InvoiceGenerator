@@ -1,0 +1,13 @@
+{
+	"meta": { "invNumber": "1", "poRef": "Web", "invDate": "2026-01-15" },
+	"buyer": {
+		"org": "Sample Client Ltd.",
+		"dept": "Attn: Alex",
+		"addr1": "100 Sample St",
+		"city": "London",
+		"prov": "ON",
+		"postal": "N6A 1A1"
+	},
+	"items": [{ "description": "Project deposit (50%)", "qty": 1, "rate": 500 }],
+	"texts": { "notes": "This deposit will be applied to your final invoice." }
+}
