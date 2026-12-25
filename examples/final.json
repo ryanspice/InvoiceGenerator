@@ -1,0 +1,10 @@
+{
+	"meta": { "invNumber": "2", "poRef": "Web", "invDate": "2026-02-15" },
+	"buyer": { "org": "Sample Client Ltd.", "city": "London", "prov": "ON" },
+	"tax": { "enabled": true },
+	"items": [
+		{ "description": "Website design", "qty": 1, "rate": 400 },
+		{ "description": "Online store setup", "qty": 1, "rate": 600 }
+	],
+	"credits": [{ "description": "Deposit paid (Invoice 1)", "amount": 500 }]
+}

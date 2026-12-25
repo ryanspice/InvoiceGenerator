@@ -22,10 +22,14 @@ Thumbs.db
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
-# Paraglide
-src/lib/paraglide
+# Your own details and real client invoices stay out of git
+/my-details.json
+/invoices
 
-*storybook.log
-storybook-static
-project.inlang/cache/plugins/2sy648wh9sugi
-project.inlang/cache/plugins/ygx0uiahq6uw
+# Saved templates, exports and agent work can hold client data
+/.cache
+/.ai
+/templates.json
+/ui.json
+/test-results
+/playwright-report

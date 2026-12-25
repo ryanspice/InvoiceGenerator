@@ -1,0 +1,14 @@
+{
+	"seller": {
+		"company": "Your Company Inc.",
+		"name": "Your Name",
+		"email": "you@example.com",
+		"phone": "",
+		"street": "1 Example St",
+		"city": "London",
+		"prov": "ON",
+		"postal": "N6A 1A1",
+		"corpNo": "",
+		"taxNumber": "123456789 RT0001"
+	}
+}
